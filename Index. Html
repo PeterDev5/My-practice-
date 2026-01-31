@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Navigation Bar</title>
+    <style>
+        /* CSS ekhanei likhe dicchi jate apnar shubidha hoy */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f2f5;
+            margin: 0;
+            font-family: sans-serif;
+        }
+        .nav-bar {
+            background: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 30px;
+        }
+        .nav-bar span {
+            font-size: 24px;
+            cursor: pointer;
+            color: #555;
+        }
+        .nav-bar span:hover {
+            color: #ff7675; /* Apnar screenshot-er moto lalche color */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav-bar">
+        <span>🏠</span>
+        <span>🔍</span>
+        <span>❤️</span>
+        <span>🔔</span>
+        <span>👤</span>
+    </div>
+
+</body>
+</html>
